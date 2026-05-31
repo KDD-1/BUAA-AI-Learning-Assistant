@@ -212,5 +212,3 @@ BUAA_AI_Assistant/
 本项目仅用于课程学习目的。
 
 ---
-
-🤖 Generated with [Claude Code](https://claude.com/claude-code)
